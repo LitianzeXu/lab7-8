@@ -64,7 +64,10 @@ function cardHTML(t){
 }
 
 const tourList = document.querySelector("#tourList");
-tourList.innerHTML = items.map(cardHTML).join("");
+tourList.innerHTML = "";
+for ( item in tours){
+    tourList.innerHTML = tourList.innerHTML + cardHTML (item)
+}
 
 const savedIds = [];
 const savedCount = document.querySelector("#savedCount");
