@@ -1,5 +1,6 @@
 // Lab 7 &8: Campus Cafe page (index.html). Test after each step.
 // If you use an AI tool, describe how you used it in a comment here.
+// I used ChatGPT to help check why the saved counter was not updating. It turned out to be a spelling error.
 
 // PART B: CHANGE THE PAGE
 // - Set the h1 (#pageTitle) text to a title of your choice.
